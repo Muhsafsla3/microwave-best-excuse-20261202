@@ -12,8 +12,9 @@ any working directory produces the same bytes.
 import os
 
 ENTRY = (
-    "I spun the plate for two minutes straight \u2014 the magnetron "
-    "called in sick, and I don't cover its shifts."
+    "I spun the plate for two minutes straight "
+    "\u2014 the magnetron called in sick, "
+    "and I don't cover its shifts."
 )
 
 
@@ -24,7 +25,9 @@ def resolve_output_dir() -> str:
 
 def entry_path(out_dir: str) -> str:
     """Return the full path of the entry file inside out_dir."""
-    return os.path.join(out_dir, "entry.txt")
+    return os.path.join(
+        out_dir, "entry.txt"
+    )
 
 
 def write_entry(path: str) -> None:
